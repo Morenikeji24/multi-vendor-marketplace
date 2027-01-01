@@ -1,7 +1,7 @@
 {
-  "name": "node-api-boilerplate",
+  "name": "vendor-marketplace-api",
   "version": "1.0.0",
-  "description": "Docker-free reusable REST API starter using Node.js, Express, PostgreSQL, Prisma, Zod and JWT.",
+  "description": "A multi-vendor marketplace REST API built with Node.js, Express and PostgreSQL.",
   "type": "module",
   "main": "src/server.js",
   "engines": {
